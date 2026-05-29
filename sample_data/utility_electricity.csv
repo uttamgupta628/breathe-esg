@@ -1,0 +1,11 @@
+meter_id,site_name,billing_period_start,billing_period_end,consumption_kwh,unit,tariff_code,total_amount_inr
+MTR-MUM-001,Mumbai HQ - 5th Floor,2024-04-01,2024-04-30,18420,kWh,HT-II,184200
+MTR-MUM-002,Mumbai HQ - Warehouse,2024-04-01,2024-04-30,9810,kWh,LT-IV,78480
+MTR-DEL-001,Delhi Office - Connaught Place,2024-04-01,2024-04-30,12350,kWh,HT-I,123500
+MTR-BLR-001,Bangalore Tech Park Unit A,2024-04-01,2024-04-30,24600,kWh,HT-II,221400
+MTR-BLR-002,Bangalore Tech Park Unit B,2024-04-01,2024-04-30,8900,kWh,LT-IV,80100
+MTR-MUM-001,Mumbai HQ - 5th Floor,2024-05-01,2024-05-31,19100,kWh,HT-II,191000
+MTR-MUM-002,Mumbai HQ - Warehouse,2024-05-01,2024-05-31,10200,kWh,LT-IV,81600
+MTR-DEL-001,Delhi Office - Connaught Place,2024-05-01,2024-05-31,13100,kWh,HT-I,131000
+MTR-BLR-001,Bangalore Tech Park Unit A,2024-05-01,2024-05-31,26800,MWh,HT-II,241200
+MTR-HYD-001,Hyderabad Office,2024-05-01,2024-05-31,7650,kWh,LT-III,68850

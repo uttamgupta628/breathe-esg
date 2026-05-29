@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+.env
+media/
+staticfiles/
+node_modules/
+frontend/dist/
+*.egg-info/
+.DS_Store

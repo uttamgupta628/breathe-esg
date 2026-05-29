@@ -1,0 +1,55 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0f1117;
+  --surface: #1a1d2e;
+  --surface2: #232638;
+  --border: #2e3150;
+  --accent: #4ade80;
+  --accent2: #60a5fa;
+  --warn: #fbbf24;
+  --danger: #f87171;
+  --text: #e2e8f0;
+  --muted: #8892a4;
+  --radius: 8px;
+}
+
+body { background: var(--bg); color: var(--text); font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 14px; line-height: 1.5; }
+
+a { color: var(--accent2); text-decoration: none; }
+
+button { cursor: pointer; border: none; border-radius: var(--radius); font-size: 13px; font-weight: 500; padding: 6px 14px; transition: opacity .15s; }
+button:hover { opacity: .85; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+
+.btn-primary   { background: var(--accent);  color: #0f1117; }
+.btn-secondary { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+.btn-danger    { background: var(--danger);   color: #fff; }
+.btn-warn      { background: var(--warn);     color: #0f1117; }
+
+input, select, textarea {
+  background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius);
+  color: var(--text); padding: 7px 10px; font-size: 13px; width: 100%;
+  outline: none;
+}
+input:focus, select:focus { border-color: var(--accent2); }
+
+table { width: 100%; border-collapse: collapse; }
+th { background: var(--surface2); color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; padding: 10px 12px; text-align: left; position: sticky; top: 0; z-index: 1; }
+td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: rgba(255,255,255,.02); }
+
+.badge {
+  display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: 600;
+}
+.badge-pending  { background: rgba(251,191,36,.15);  color: var(--warn); }
+.badge-approved { background: rgba(74,222,128,.15);  color: var(--accent); }
+.badge-flagged  { background: rgba(248,113,113,.15); color: var(--danger); }
+.badge-rejected { background: rgba(139,92,246,.15);  color: #a78bfa; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+
+.tag-scope1 { color: #fb923c; }
+.tag-scope2 { color: var(--accent2); }
+.tag-scope3 { color: #c084fc; }
